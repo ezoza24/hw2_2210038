@@ -1,0 +1,111 @@
+<launch>
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="paused" value="false" />
+    <arg name="gui" value="true" />
+  </include>
+
+  <group ns="tb3_0">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_0" args="-urdf -model tb3_0 -x -5.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_1">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_1" args="-urdf -model tb3_1 -x -4.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_2">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_2" args="-urdf -model tb3_2 -x -4.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_3">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_3" args="-urdf -model tb3_3 -x -3.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_4">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_4" args="-urdf -model tb3_4 -x -3.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_5">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_5" args="-urdf -model tb3_5 -x -2.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_6">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_6" args="-urdf -model tb3_6 -x -2.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_7">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_7" args="-urdf -model tb3_7 -x -1.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_8">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_8" args="-urdf -model tb3_8 -x -1.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_9">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_9" args="-urdf -model tb3_9 -x -0.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_10">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_10" args="-urdf -model tb3_10 -x 0.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_11">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_11" args="-urdf -model tb3_11 -x 0.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_12">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_12" args="-urdf -model tb3_12 -x 1.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_13">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_13" args="-urdf -model tb3_13 -x 1.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_14">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_14" args="-urdf -model tb3_14 -x 2.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_15">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_15" args="-urdf -model tb3_15 -x 2.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_16">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_16" args="-urdf -model tb3_16 -x 3.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_17">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_17" args="-urdf -model tb3_17 -x 3.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_18">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_18" args="-urdf -model tb3_18 -x 4.0 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_19">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_19" args="-urdf -model tb3_19 -x 4.5 -y -4.0 -param robot_description" />
+  </group>
+
+  <group ns="tb3_20">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_2210038)/urdf/modified_burger.urdf.xacro" />
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_20" args="-urdf -model tb3_20 -x 5.0 -y -4.0 -param robot_description" />
+  </group>
+</launch>
